@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>My Movie Website</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 20px;
+            background-color: #f5f5f5;
+        }
+        h1 {
+            text-align: center;
+            color: #2c3e50;
+        }
+        .gallery {
+            display: flex;
+            gap: 20px;
+            justify-content: center;
+            margin: 20px 0;
+        }
+        .gallery img {
+            width: 200px;
+            height: 300px;
+            object-fit: cover;
+            border-radius: 10px;
+            box-shadow: 0px 4px 8px rgba(0,0,0,0.2);
+        }
+        table {
+            width: 80%;
+            margin: 20px auto;
+            border-collapse: collapse;
+        }
+        table, th, td {
+            border: 1px solid #2c3e50;
+        }
+        th, td {
+            padding: 12px;
+            text-align: center;
+        }
+        th {
+            background-color: #34495e;
+            color: white;
+        }
+        ol {
+            width: 50%;
+            margin: auto;
+            font-size: 18px;
+        }
+        iframe {
+            display: block;
+            margin: 30px auto;
+            border-radius: 10px;
+        }
+        footer {
+            text-align: center;
+            margin-top: 30px;
+            font-size: 14px;
+            color: #555;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>🎬 Welcome to My Movie Website 🎬</h1>
+    <p style="text-align:center;">This website showcases some of the best movies ever made. Here you’ll find posters, trailers, a movie list, and more.</p>
+
+    <!-- Movie Gallery -->
+    <div class="gallery">
+        <img src="https://www.imdb.com/title/tt1375666/mediaviewer/rm3426651392/?ref_=tt_ov_i" alt="Inception">
+        <img src="https://www.imdb.com/title/tt4154796/mediaviewer/rm2775147008/?ref_=tt_ov_i" alt="Avengers Endgame">
+        <img src="https://www.imdb.com/title/tt0468569/mediaviewer/rm4023877632/?ref_=tt_ov_i" alt="The Dark Knight">
+    </div>
+
+    <!-- Movie Table -->
+    <h2 style="text-align:center;">Top Movies Table</h2>
+    <table>
+        <tr>
+            <th>Movie</th>
+            <th>Year</th>
+            <th>Rating</th>
+        </tr>
+        <tr>
+            <td>Inception</td>
+            <td>2010</td>
+            <td>8.8/10</td>
+        </tr>
+        <tr>
+            <td>Avengers: Endgame</td>
+            <td>2019</td>
+            <td>8.4/10</td>
+        </tr>
+        <tr>
+            <td>The Dark Knight</td>
+            <td>2008</td>
+            <td>9.0/10</td>
+        </tr>
+    </table>
+
+    <!-- Ordered List -->
+    <h2 style="text-align:center;">My Top 5 Favorite Movies</h2>
+    <ol>
+        <li>Inception</li>
+        <li>The Dark Knight</li>
+        <li>Avengers: Endgame</li>
+        <li>Interstellar</li>
+        <li>Spider-Man: No Way Home</li>
+    </ol>
+
+    <!-- Movie Trailer -->
+    <h2 style="text-align:center;">Featured Trailer</h2>
+    <iframe width="560" height="315" 
+        src="https://www.youtube.com/embed/YoHD9XEInc0" 
+        title="Inception Trailer" frameborder="0" 
+        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
+        allowfullscreen></iframe>
+
+    <footer>
+        <p>© 2025 My Movie Website | Made with ❤️ for movie lovers</p>
+    </footer>
+
+</body>
+</html>
